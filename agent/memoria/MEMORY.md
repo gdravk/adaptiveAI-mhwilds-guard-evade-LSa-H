@@ -1,6 +1,6 @@
 - [Versioned mod files](nomear-arquivo-com-versao.md) — each change = new aviso_lanca_vX.Y.lua; game folder read-only; PT-BR no accents
 - [Monster list update](atualizar-lista-monstros.md) — run atualizar_lista.pl only when needed (after fight reports), not every message
-- [Estudo aprendizado de golpes](estudo-aprendizado-golpes.md) — hitbox activateAttack, evHit_Damage etc.; notes in C:/Users/<usuario>/Desktop/IA-INFOaprendizadoGolpes/ESTUDO_CLAUDE.txt (outside project)
+- [Estudo aprendizado de golpes](estudo-aprendizado-golpes.md) — hitbox activateAttack, evHit_Damage etc.; notes in C:/Users/<usuario>/Desktop/IA-INFOaprendizadoGolpes (outside project)
 - [So comandos reais / forcar](so-comandos-reais.md) — reads game + commands; forcing defense actions allowed (always on); never cancel hits or give invincibility
 - [Arma guardada e mods testados](regras-arma-guardada-e-mods-testados.md) — sheathed = mod does nothing; tested mods' values win over our measurements
 - [Prioridades LS numeracao](prioridades-ls-numeracao.md) — LS: SS+ISS 1, FS 2, esquiva 3; 0 = M4

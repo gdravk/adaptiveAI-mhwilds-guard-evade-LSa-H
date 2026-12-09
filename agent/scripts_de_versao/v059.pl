@@ -1,5 +1,5 @@
 local $/; my $s = <STDIN>;
-open(my $fc, "<", "C:/Users/<usuario>/AppData/Local/Temp/claude/51384b687d73fb02/81a0a51e-3866-4ec1-ad32-dcb23497a1eb/scratchpad/controle059.lua") or die "controle";
+open(my $fc, "<", "<pasta temporaria>/controle059.lua") or die "controle";
 my $controle = <$fc>; close $fc;
 sub troca { my ($velho, $novo, $nome) = @_; my $i = index($s, $velho); die "$nome nao achado" if $i < 0; substr($s, $i, length($velho)) = $novo; }
 

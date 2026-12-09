@@ -8,7 +8,7 @@ metadata:
   modified: 2026-11-13T23:14:31.749Z
 ---
 
-Each new version of the mod is a new file named aviso_lanca_vX.Y.lua in D:\Claude outros\MOD Evade Block MH Wilds (the user installs it into reframework\autorun themselves, one version at a time). The game folder E:\SteamLibrary\steamapps\common\MonsterHunterWilds is read-only for me: never create, change or delete anything there. All code and texts in PT-BR with no accents or ç.
+Each new version of the mod is a new file named aviso_lanca_vX.Y.lua in the project folder (the user installs it into reframework\autorun themselves, one version at a time). The game folder E:\SteamLibrary\steamapps\common\MonsterHunterWilds is read-only for me: never create, change or delete anything there. All code and texts in PT-BR with no accents or ç.
 
 **Why:** explicit user rules from the start of the project.
 

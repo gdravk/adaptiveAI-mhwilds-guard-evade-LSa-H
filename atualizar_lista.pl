@@ -7,7 +7,9 @@
 use strict; use warnings;
 use JSON::PP;
 
-my $pasta_mod = "D:/Claude outros/MOD Evade Block MH Wilds";
+# a pasta do mod e a pasta deste script
+use FindBin;
+my $pasta_mod = $FindBin::Bin;
 my $aprendizado = "E:/SteamLibrary/steamapps/common/MonsterHunterWilds/reframework/data/aviso_lanca_aprendizado.json";
 my $lista = "$pasta_mod/Lista de monstros.txt";
 my $minimo = 95;
