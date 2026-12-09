@@ -1,14 +1,30 @@
-# Defesa Automática - Monster Hunter Wilds
+# Defesa Automática para Monster Hunter Wilds
 
-Mod em Lua para o [REFramework](https://github.com/praydog/REFramework). Enquanto você luta, ele aprende os golpes dos monstros grandes. Quando vê chegando um golpe que já conhece, mostra uma barra de previsão na tela (o marcador encosta na linha na hora do impacto) e faz a defesa da sua arma no tempo certo: guarda, Power Guard, Foresight Slash, Special Sheathe + Iai Spirit Slash, esquiva e as outras.
+Mod em Lua para o [REFramework](https://github.com/praydog/REFramework). Enquanto você luta, ele aprende os golpes dos monstros grandes. Quando reconhece um golpe chegando, mostra uma barra de previsão na tela (o marcador encosta na linha na hora do impacto) e faz a defesa da sua arma no tempo certo: guarda, Power Guard, Foresight Slash, Special Sheathe + Iai Spirit Slash, Tackle, esquiva e as outras.
 
-Funciona com as 14 armas, jogando sozinho ou no SOS.
+O projeto tem dois mods:
+
+| Arquivo | Armas |
+|---|---|
+| `aviso_lanca_vX.YY.lua` | as 14 armas, sozinho ou no SOS |
+| `aviso_OnlyGreatsword_vX.YY.lua` | só a Great Sword, com Tackle, aviso de carga e soltar automático |
 
 O "IA" do nome é aprendizado por medição: o mod mede o tempo e o alcance de cada golpe e guarda o que funcionou. Não há rede neural.
 
+## Versões na raiz
+
+Todas as versões, da 0.3 à 1.52, estão em `All versions/`. Na raiz ficam só as estáveis:
+
+| Arquivo | Qual é |
+|---|---|
+| `aviso_OnlyGreatsword_v1.52.lua` | versão atual da Great Sword |
+| `aviso_lanca_v1.41 ultima versao estavel.lua` | última versão estável das 14 armas |
+| `aviso_lanca_v1.04 - primeira versao LS estavel.lua` | primeira versão estável da Long Sword |
+| `aviso_lanca_v0.42-versao estavel.lua` | primeira versão estável, com Foresight Slash e esquiva pela memória de apertos do jogo |
+
 ## O que o mod não faz
 
-O mod não anula golpe do monstro e não dá invencibilidade. A defesa é a mesma ação que você faria: ele pede a ação ao jogo ou aperta os botões. Nenhum valor do jogo muda (dano, vida, duração da invencibilidade). Com a arma guardada, ele não faz nada.
+O mod não anula golpe do monstro e não dá invencibilidade. A defesa é uma ação que já existe no jogo: o mod pede essa ação ao jogo ou aperta os botões. Nenhum valor do jogo muda (dano, vida, duração da invencibilidade). Com a arma guardada ele não faz nada, a não ser que você ligue "Funcionar sempre" na versão da Great Sword; aí ele só esquiva.
 
 ## Requisitos
 
@@ -18,12 +34,12 @@ O mod não anula golpe do monstro e não dá invencibilidade. A defesa é a mesm
 ## Instalação
 
 1. Instale o REFramework na pasta do jogo.
-2. Copie a versão mais nova (`aviso_lanca_vX.YY.lua`) para `MonsterHunterWilds/reframework/autorun/` e deixe só uma versão do mod nessa pasta.
-3. Abra o jogo. O menu do mod fica no REFramework (tecla Insert), em "Defesa Automatica".
+2. Copie uma das versões da raiz para `MonsterHunterWilds/reframework/autorun/`. Deixe só um arquivo do mod nessa pasta.
+3. Abra o jogo. O menu do mod fica no REFramework (tecla Insert): "Defesa Automatica" na versão das 14 armas e "Defesa Automatica GS" na da Great Sword.
 
 ## Botões
 
-O README usa os botões padrão do jogo:
+Botões padrão do jogo:
 
 | Ação | Controle PlayStation | Controle Xbox | Teclado e mouse |
 |---|---|---|---|
@@ -35,12 +51,28 @@ O README usa os botões padrão do jogo:
 
 Na maior parte das defesas o mod pede a ação direto ao jogo, e aí os seus botões não importam. Algumas defesas usam toques gravados. Se você mudou os botões do jogo, grave esses toques de novo em Avancado > Testar / reaprender botoes.
 
-## Menu
+## Menu da versão das 14 armas
 
-- **Defesa automatica**: liga e desliga. **Mostrar aviso na tela**: liga e desliga o aviso.
-- **Configurar Barra de previsao**: tamanho, opacidade e posição da barra. Ela pode ficar sempre visível ou desligada.
-- **Ajustes da arma**: mostra só as opções da arma que está na mão, como usar Power Guard, usar SS+ISS ou Somente SS+ISS.
-- **Avancado**: relatório, tempo de cada defesa, teste e gravação dos botões.
+- "Defesa automatica" liga e desliga a defesa, e "Mostrar aviso na tela" liga e desliga o aviso.
+- "Configurar Barra de previsao" muda o tamanho, a opacidade e a posição da barra. Ela pode ficar sempre visível ou desligada.
+- "Ajustes da arma" mostra só as opções da arma que está na mão, como usar Power Guard, usar SS+ISS ou Somente SS+ISS.
+- "Avancado" tem o relatório, o tempo de cada defesa, o teste e a gravação dos botões.
+
+## Versão da Great Sword
+
+A versão só da Great Sword saiu da 1.42 das 14 armas. Ela defende com o Tackle e com a esquiva, e no menu cada um pode ser legítimo ou forçado. O Tackle legítimo só sai durante a carga do Charged, Strong ou True Charged Slash, onde o jogo aceita o Tackle a qualquer momento; fora da carga vai a esquiva. A esquiva legítima aperta o botão de esquiva e o jogo decide quando ela sai, como se fosse você. Durante a carga ela não sai, então golpe de lado ou de trás também vai para o Tackle. No modo forçado, o mod pede a ação ao jogo na hora, por cima de qualquer animação.
+
+Outras opções do menu:
+
+- "Avisar carga" mostra três quadrados, um por nível. O nível 3 é a hora de soltar e fica vermelho; se passar do ponto, fica azul.
+- "Soltar automatico" solta o ataque por você no nível 3. Se um golpe que o mod vai segurar com o Tackle chega em menos de 450 ms, ele espera o Tackle.
+- "Mostrar proxima carga" mostra qual Charged Slash sai se você segurar o ataque agora: 1 Charged Slash (azul-bebê), 2 Strong Charged Slash (roxo) ou 3 True Charged Slash (rosa).
+- "Tenho earplugs" faz o mod ignorar os rugidos, para quem tem earplugs no máximo.
+- "Guardar arma forcado" guarda a arma na hora em que você aperta o botão de guardar, por cima de qualquer animação.
+- "Funcionar sempre" faz o mod esquivar também com a arma guardada. Começa desligado.
+- "Desligar ajudas visuais" tira tudo do mod da tela; ele continua funcionando.
+
+Enquanto você segura o botão de guardar a arma, o mod não faz nada. Depois que você solta, ele espera 1,5 s ou até você voltar a atacar com a arma na mão.
 
 ## Arquivos que o mod cria (em `reframework/data/`)
 
@@ -52,13 +84,15 @@ Na maior parte das defesas o mod pede a ação direto ao jogo, e aí os seus bot
 | `aviso_lanca_opcoes.json` | opções do menu |
 | `aviso_lanca_prints/` | relatório de cada sessão, com defesas, danos e o quanto o mod conhece de cada monstro |
 
+A versão da Great Sword grava os mesmos arquivos com `aviso_gs_` no lugar de `aviso_lanca_`. Na primeira vez, ela começa do aprendizado e das áreas de ataque da versão das 14 armas.
+
 ## Como ele aprende
 
 Todo golpe de monstro é uma sequência de animações. O mod mede quanto tempo passa entre o começo da animação e o impacto. Essa medida vem de golpes que acertam você, de golpes que você defende ou esquiva, da área de ataque que o monstro liga (mesmo quando ela não pega ninguém) e da área de ataque chegando perto do seu corpo.
 
-Depois de ver o mesmo golpe 2 vezes, o mod já avisa e defende. No SOS, golpes em outros jogadores não ensinam nada, porque chegam ao seu jogo atrasados pela rede.
+Depois de ver o mesmo golpe 2 vezes, o mod já avisa e defende. No SOS, golpes em outros jogadores não ensinam nada, porque chegam ao seu jogo atrasados pela rede. A versão da Great Sword também guarda de onde cada golpe chegou em você (a distância e para onde o monstro olhava) e não defende um golpe que vem de bem mais longe.
 
-## Prioridades
+## Prioridades da versão das 14 armas
 
 | Arma | Ordem das defesas |
 |---|---|
@@ -70,29 +104,46 @@ Depois de ver o mesmo golpe 2 vezes, o mod já avisa e defende. No SOS, golpes e
 | Heavy Bowgun | Perfect Block, depois esquiva |
 | Outras armas | esquiva |
 
-Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interrompe esse comando. Ele precisa estar gravado no menu Avancado.
+Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interrompe esse comando. Ele precisa estar gravado no menu Avancado. Na versão só da Great Sword a ordem é Tackle, depois esquiva.
 
 ## Pastas do repositório
 
 | Pasta | O que tem |
 |---|---|
-| raiz | todas as versões do mod (`aviso_lanca_v*.lua`), a lista de monstros com a porcentagem de conhecimento e o script que atualiza essa lista |
-| `core/` | a versão que estava no jogo e a configuração do menu |
+| raiz | as versões estáveis do mod, a lista de monstros com a porcentagem de conhecimento e o script que atualiza essa lista |
+| `All versions/` | todas as versões do mod. Em `All versions/greatsword/` ficam as versões da Great Sword com a numeração própria delas (`aviso_gs_v1.00` é a `aviso_OnlyGreatsword_v1.42`). |
+| `core/` | a versão das 14 armas que estava no jogo (1.41) e a configuração do menu |
 | `brain/` | o que o mod aprendeu: golpes, áreas de ataque e defesas |
 | `models/` | os toques de botão gravados |
 | `cognition/` | relatórios das lutas, leituras do SS+ISS e rascunhos de análise |
 | `agent/` | ferramentas de verificação, scripts que montaram cada versão e as regras do projeto |
 | `imagens/` | as imagens deste README |
 
----
-
 # Histórico de versões
 
-## 1.4x - Lance
+## Great Sword: 1.42 a 1.52 (`aviso_OnlyGreatsword`)
 
+A numeração própria da Great Sword vai entre parênteses.
+
+- **1.52 (1.10)** A pausa depois de soltar o botão de guardar a arma acaba quando você volta a atacar com a arma na mão. O soltar automático tenta até 6 vezes.
+- **1.51 (1.09)** Golpe que chega antes da hora da defesa, ou com o mod parado, não muda mais o aprendizado. Se o Tackle sai enquanto o mod tenta soltar a carga, o botão volta na hora e você continua carregando depois do Tackle.
+- **1.50 (1.08)** Depois de um Tackle que segura um golpe, a carga volta já no nível 3, e o soltar automático tenta de novo até o jogo aceitar. Durante o Tackle, golpe de lado ou de trás fica com o próprio Tackle.
+- **1.49 (1.07)** Revisão: a ação do personagem não fica parada no fim da quest, a barra não mostra golpe que o mod não vai defender e o mod salva menos durante a luta.
+- **1.48 (1.06)** Fim da travada no fim da luta com o "Guardar arma forcado". O mod aprende de onde cada golpe chegou em você e não defende golpe vindo de bem mais longe. Caído ou montado no monstro, ele não faz nada.
+- **1.47 (1.05)** Opções "Tenho earplugs", "Desligar ajudas visuais", "Mostrar proxima carga", "Guardar arma forcado" e "Funcionar sempre".
+- **1.46 (1.04)** Na carga, golpe de lado ou de trás vai para o Tackle, porque a esquiva legítima não sai ali.
+- **1.45 (1.03)** Soltar automático. O aviso do nível 3 fica maior. O botão de guardar a arma passa na frente de tudo.
+- **1.44 (1.02)** Aviso de carga vermelho na hora de soltar e azul quando passa do ponto.
+- **1.43 (1.01)** Tackle e esquiva em pares no menu, legítimo e forçado.
+- **1.42 (1.00)** Primeira versão só da Great Sword, feita a partir da 1.42 das 14 armas: Tackle, esquiva e aviso de carga.
+
+## 1.4x: Lance e Great Sword
+
+- **1.42** Great Sword com Tackle: Tackle, depois guarda, depois esquiva. A versão só da Great Sword começou daqui.
+- **1.41** Dano que passa pela guarda ou pelo Power Guard não conta mais como golpe levado. Última versão estável das 14 armas.
 - **1.40** A Lance fica sem contra-ataque: guarda, Power Guard e esquiva.
 
-## 1.3x - Lance, limpeza e SOS
+## 1.3x: Lance, limpeza e SOS
 
 - **1.39** Lance: quando você leva o golpe, a defesa conta como falha mesmo que o jogo tenha avisado guarda. Golpe previsto pela geometria não muda o aprendizado. A defesa de um golpe só sobe de nível depois de 2 falhas seguidas.
 - **1.38** Lance: ordem nova (guarda, Power Guard, contra-ataque, esquiva). A defesa é pedida de novo a cada 0,12s até sair, por cima de qualquer animação, inclusive durante a corrida da Lance. O contra-ataque passa a ser pedido direto ao jogo.
@@ -105,12 +156,12 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **1.31** Revisão da medição de invencibilidade: usa a mediana e a esquiva sai no máximo 200 ms mais cedo.
 - **1.30** "FS já em andamento" só espera se esse FS ainda cobre o golpe.
 
-## 1.2x - Skills, dano e alcance
+## 1.2x: skills, dano e alcance
 
 - **1.29** O alcance do golpe também vem da área de ataque. Corrige golpes que chegavam mais longe do que já tinham acertado.
 - **1.28** Acertos do FS feitos com mais invencibilidade (Evade Window) não enganam o aprendizado quando você joga sem a skill.
 - **1.27** A invencibilidade é lida do jogo a cada momento (Evade Window, Bubbly Dance, mantos). Esquiva e FS saem mais cedo quando ela é maior.
-- **1.26** "Levou o golpe" vem do próprio jogo, não da vida. Isso vale com Divine Blessing, escudo do Gogmazios, Rocksteady, veneno e fogo. Fogo amigo não conta.
+- **1.26** Quem diz se o golpe acertou é o próprio jogo (antes era a perda de vida). Assim funciona com Divine Blessing, escudo do Gogmazios, Rocksteady, veneno e fogo. Fogo amigo não conta.
 - **1.25** Perda de vida sem golpe (veneno, efeitos) é ignorada para qualquer monstro.
 - **1.24** Revisão da regra dos 3 FS.
 - **1.23** No máximo 3 FS seguidos; o 4º vira esquiva.
@@ -118,7 +169,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **1.21** O dano pequeno de efeito (o tique do Gore Magala) não conta como golpe.
 - **1.20** Aprende pela área de ataque sozinha, mesmo quando o golpe não acerta ninguém.
 
-## 1.0x e 1.1x - Long Sword
+## 1.0x e 1.1x: Long Sword
 
 - **1.19** Preparação para o SOS: só contam os avisos da sua arma.
 - **1.18** O ISS não tem invencibilidade, só o contra de 0,3s. Os golpes seguintes ficam com o FS.
@@ -141,7 +192,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **1.01** O SS não é pedido durante esquiva ou dano.
 - **1.00** SS+ISS que dá certo sobe um nível. O FS sai quando não dá tempo de SS+ISS.
 
-## 0.9x - As 14 armas e ações forçadas
+## 0.9x: as 14 armas e ações forçadas
 
 - **0.99** Luta com as 14 armas. Guarda, contra-ataque e Power Guard forçados.
 - **0.98** Charge Blade: a esquiva da forma machado não desfaz a forma.
@@ -159,7 +210,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **0.91** Perfil para as 14 armas. Guard Up passa a ser sempre considerado.
 - **0.90** Limpeza do menu e do código.
 
-## 0.8x - Aprendizado novo e ações forçadas
+## 0.8x: aprendizado novo e ações forçadas
 
 - **0.89** FS, SS, ISS e esquiva pedidos direto ao jogo na hora da defesa.
 - **0.88** Correção do travamento no "Saving..." e da trava de botões que vazava.
@@ -174,7 +225,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **0.79** Ajustes no aprendizado novo.
 - **0.78** Aprende pelo contato do golpe e pela área de ataque.
 
-## 0.7x - Barra de previsão e golpes múltiplos
+## 0.7x: barra de previsão e golpes múltiplos
 
 - **0.77** Opção "Desligar a barra".
 - **0.76** Opção "Sempre visível".
@@ -190,7 +241,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **0.71** A trava descobre botões de ataque que escapavam.
 - **0.70** Golpes múltiplos, em sequência rápida.
 
-## 0.6x - Trava dos seus golpes (Long Sword)
+## 0.6x: trava dos seus golpes (Long Sword)
 
 - **0.69** Golpes em sequência usam SS+ISS na barra vermelha.
 - **0.68** Correção de travamento no fim da luta, quando o monstro já tinha sumido.
@@ -208,7 +259,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **0.61** A postura do SS fica travada quando vem golpe.
 - **0.60** O mod aprende até quando o combo deixa sair FS e SS.
 
-## 0.5x - SS+ISS e online
+## 0.5x: SS+ISS e online
 
 - **0.59** SS+ISS: os seus botões ficam livres até o SS sair.
 - **0.58** Aprende também quando o FS ou o ISS defendem.
@@ -233,7 +284,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **0.51** A trava dos botões é aprendida por animação.
 - **0.50** Revisão da 0.45 à 0.49.
 
-## 0.4x - Foresight, relatório e variantes
+## 0.4x: Foresight, relatório e variantes
 
 - **0.49** Cada variante de monstro tem o seu aprendizado. Guardar a arma e correr vira a prioridade máxima.
 - **0.48** O Foresight tem prioridade sobre todos os seus botões.
@@ -276,8 +327,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 
   ![Toques gravados e relatório. O ataque automático saiu na versão seguinte.](imagens/v0.40-chat-1.png)
 
-
-## 0.3x - Long Sword e Hammer
+## 0.3x: Long Sword e Hammer
 
 - **0.39** Iai: o mod segura o botão especial (R2 / RT) até o Iai sair.
 
@@ -332,7 +382,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 - **0.31** Guard Up: golpes "impossíveis de guardar" passam a ser guardados.
 - **0.30** Revisão da Long Sword e do Hammer.
 
-## 0.2x - Prioridade, direção e 7 armas
+## 0.2x: prioridade, direção e 7 armas
 
 - **0.29** Long Sword (Foresight, SS + Iai) e Hammer (Charged Step). Os comandos da Long Sword foram estudados a partir da lista de ações do jogo, parado e depois de um golpe:
 
@@ -369,7 +419,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 
 - **0.20** Power Guard na ordem certa.
 
-## 0.1x - Defesa automática
+## 0.1x: defesa automática
 
 - **0.19** Defesa com prioridade e direção do golpe.
 
@@ -408,7 +458,7 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 
 - **0.9 e 0.10** Primeira defesa automática: guarda, contra-ataque e esquiva.
 
-## 0.3 a 0.8 - Primeiras versões
+## 0.3 a 0.8: primeiras versões
 
 - **0.8** Guarda automática.
 

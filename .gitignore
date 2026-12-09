@@ -9,3 +9,5 @@ agent/ferramentas/oa.txt
 agent/ferramentas/od.txt
 # versao em texto puro do README (o GitHub mostra o README.md)
 README.txt
+# mods de outras pessoas (nao vao para o GitHub)
+outros_mods/
