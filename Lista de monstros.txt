@@ -2,76 +2,76 @@
 ### Lista Completa e Atualizada (34 Monstros Base + Variações)
 
 1. Ajarakan - 61%
-2. Tempered Ajarakan - 0%
-3. Arkveld - 0%
+2. Tempered Ajarakan - 61%
+3. Arkveld - 45%
 4. Guardian Arkveld - 0%
-5. Tempered Arkveld - 21%
-6. Arch-tempered Arkveld - 68%
+5. Tempered Arkveld - 59%
+6. Arch-tempered Arkveld - 87%
 7. Balahara - 0%
-8. Tempered Balahara - 0%
+8. Tempered Balahara - 43%
 9. Blangonga - 0%
-10. Tempered Blangonga - 0%
+10. Tempered Blangonga - 73%
 11. Chatacabra - 98%
-12. Tempered Chatacabra - 0%
-13. Congalala - 45%
-14. Tempered Congalala - 66%
-15. Doshaguma - 48%
+12. Tempered Chatacabra - 68%
+13. Congalala - 54%
+14. Tempered Congalala - 70%
+15. Doshaguma - 39%
 16. Guardian Doshaguma - 55%
-17. Tempered Doshaguma - 0%
-18. Tempered Guardian Doshaguma - 83%
-19. Gogmazios - 0%
-20. Gore Magala - 0%
-21. Tempered Gore Magala - 65%
-22. Gravios - 0%
-23. Tempered Gravios - 0%
+17. Tempered Doshaguma - 90%
+18. Tempered Guardian Doshaguma - 89%
+19. Gogmazios - 75%
+20. Gore Magala - 55%
+21. Tempered Gore Magala - 67%
+22. Gravios - 51%
+23. Tempered Gravios - 96%
 24. Guardian Ebony Odogaron - 73%
-25. Tempered Guardian Ebony Odogaron - 82%
+25. Tempered Guardian Ebony Odogaron - 96%
 26. Guardian Fulgur Anjanath - 54%
-27. Tempered Guardian Fulgur Anjanath - 82%
-28. Gypceros - 0%
-29. Tempered Gypceros - 0%
-30. Hirabami - 0%
+27. Tempered Guardian Fulgur Anjanath - 96%
+28. Gypceros - 100%
+29. Tempered Gypceros - 22%
+30. Hirabami - 19%
 31. Tempered Hirabami - 69%
 32. Jin Dahaad - 0%
 33. Tempered Jin Dahaad - 0%
-34. Arch-tempered Jin Dahaad - 0%
-35. Lagiacrus - 0%
+34. Arch-tempered Jin Dahaad - 75%
+35. Lagiacrus - 63%
 36. Tempered Lagiacrus - 95%
-37. Lala Barina - 0%
-38. Tempered Lala Barina - 81%
+37. Lala Barina - 44%
+38. Tempered Lala Barina - 78%
 39. Mizutsune - 0%
-40. Tempered Mizutsune - 72%
-41. Nerscylla - 0%
+40. Tempered Mizutsune - 80%
+41. Nerscylla - 57%
 42. Tempered Nerscylla - 0%
-43. Nerscylla Clone - 39%
-44. Nu Udra - 0%
+43. Nerscylla Clone - 0%
+44. Nu Udra - 19%
 45. Tempered Nu Udra - 78%
-46. Arch-tempered Nu Udra - 0%
-47. Omega Planetes - 89%
-48. Savage Omega Planetes - 75%
-49. Quematrice - 71%
-50. Tempered Quematrice - 47%
-51. Rathalos - 31%
+46. Arch-tempered Nu Udra - 84%
+47. Omega Planetes - 91%
+48. Savage Omega Planetes - 0%
+49. Quematrice - 75%
+50. Tempered Quematrice - 68%
+51. Rathalos - 53%
 52. Guardian Rathalos - 78%
-53. Tempered Rathalos - 13%
-54. Tempered Guardian Rathalos - 67%
-55. Rathian - 0%
-56. Tempered Rathian - 0%
-57. Rey Dau - 0%
-58. Tempered Rey Dau - 0%
-59. Arch-tempered Rey Dau - 0%
+53. Tempered Rathalos - 47%
+54. Tempered Guardian Rathalos - 77%
+55. Rathian - 27%
+56. Tempered Rathian - 79%
+57. Rey Dau - 58%
+58. Tempered Rey Dau - 64%
+59. Arch-tempered Rey Dau - 80%
 60. Rompopolo - 0%
-61. Tempered Rompopolo - 0%
-62. Seregios - 0%
-63. Tempered Seregios - 0%
+61. Tempered Rompopolo - 67%
+62. Seregios - 65%
+63. Tempered Seregios - 83%
 64. Uth Duna - 0%
-65. Tempered Uth Duna - 0%
-66. Arch-tempered Uth Duna - 0%
-67. Xu Wu - 0%
-68. Tempered Xu Wu - 0%
+65. Tempered Uth Duna - 83%
+66. Arch-tempered Uth Duna - 91%
+67. Xu Wu - 59%
+68. Tempered Xu Wu - 35%
 69. Yian Kut-Ku - 30%
-70. Tempered Yian Kut-Ku - 10%
-71. Zoh Shia - 0%
+70. Tempered Yian Kut-Ku - 15%
+71. Zoh Shia - 71%
 
 ---
 

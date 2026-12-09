@@ -10,7 +10,10 @@ use JSON::PP;
 # a pasta do mod e a pasta deste script
 use FindBin;
 my $pasta_mod = $FindBin::Bin;
-my $aprendizado = "E:/SteamLibrary/steamapps/common/MonsterHunterWilds/reframework/data/aviso_lanca_aprendizado.json";
+# o aprendizado de agora e o do mod da Great Sword (comecou do mod da lanca); sem ele, o da lanca
+my $pasta_dados = "E:/SteamLibrary/steamapps/common/MonsterHunterWilds/reframework/data";
+my $aprendizado = -e "$pasta_dados/aviso_gs_aprendizado.json" ? "$pasta_dados/aviso_gs_aprendizado.json"
+	: "$pasta_dados/aviso_lanca_aprendizado.json";
 my $lista = "$pasta_mod/Lista de monstros.txt";
 my $minimo = 95;
 
