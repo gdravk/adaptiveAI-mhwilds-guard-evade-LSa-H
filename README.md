@@ -119,7 +119,11 @@ Em todas as armas, guardar a arma e correr vem antes de tudo: o mod nunca interr
 | `agent/` | ferramentas de verificação, scripts que montaram cada versão e as regras do projeto |
 | `imagens/` | as imagens deste README |
 
-# Histórico de versões
+<br>
+
+<p align="center">
+  <img src="imagens/historico-de-versoes.svg" alt="Histórico de versões" width="100%">
+</p>
 
 ## Great Sword: 1.42 a 1.52 (`aviso_OnlyGreatsword`)
 
